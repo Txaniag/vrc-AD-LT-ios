@@ -18,7 +18,7 @@ concurrency:
 jobs:
   build-unsigned-ipa:
     name: Test and build unsigned IPA
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 45
     env:
       PROJECT: VRChatFriendTracker.xcodeproj
