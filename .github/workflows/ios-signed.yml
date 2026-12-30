@@ -24,7 +24,7 @@ permissions:
 jobs:
   build-signed-ipa:
     name: Build signed IPA
-    runs-on: macos-26
+    runs-on: macos-26-intel
     timeout-minutes: 45
     env:
       PROJECT: VRChatFriendTracker.xcodeproj
