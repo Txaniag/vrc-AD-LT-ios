@@ -32,7 +32,7 @@ iOS 不允许普通应用像 Android 前台服务那样在后台每 5 秒持续�
 
 仓库已包含可直接打开的 `VRChatFriendTracker.xcodeproj` 和：
 
-- `.github/workflows/ios.yml`：运行单元测试、构建 **未签名 IPA**、上传 Actions Artifact。
+- `.github/workflows/ios.yml`：编译应用与测试目标、构建 **未签名 IPA**、上传 Actions Artifact。
 - `.github/workflows/ios-signed.yml`：可选，使用你自己的 Apple 证书和描述文件构建**已签名 IPA**。
 
 ### 1. 普通构建（无需证书）
