@@ -49,14 +49,6 @@ jobs:
           test -n "$PROFILE_B64" || { echo "::error::Missing secret IOS_PROVISIONING_PROFILE_BASE64"; exit 1; }
           test -n "$TEAM_ID" || { echo "::error::Missing secret IOS_TEAM_ID"; exit 1; }
 
-      - name: Install XcodeGen and generate project
-        run: |
-          set -euo pipefail
-          if ! command -v xcodegen >/dev/null 2>&1; then
-            brew install xcodegen
-          fi
-          xcodegen generate
-
       - name: Import certificate and provisioning profile
         env:
           CERT_B64: ${{ secrets.IOS_CERTIFICATE_P12_BASE64 }}

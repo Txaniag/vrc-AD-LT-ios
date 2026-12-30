@@ -30,9 +30,9 @@ iOS 不允许普通应用像 Android 前台服务那样在后台每 5 秒持续�
 
 ## 用 GitHub Actions 构建
 
-仓库已包含：
+仓库已包含可直接打开的 `VRChatFriendTracker.xcodeproj` 和：
 
-- `.github/workflows/ios.yml`：生成 Xcode 工程、运行单元测试、构建 **未签名 IPA**、上传 Actions Artifact。
+- `.github/workflows/ios.yml`：运行单元测试、构建 **未签名 IPA**、上传 Actions Artifact。
 - `.github/workflows/ios-signed.yml`：可选，使用你自己的 Apple 证书和描述文件构建**已签名 IPA**。
 
 ### 1. 普通构建（无需证书）
@@ -80,19 +80,21 @@ base64 -i profile.mobileprovision | pbcopy
 
 ## 本机构建
 
-需要 macOS、Xcode 16 或更新版本，以及 [XcodeGen](https://github.com/yonaskolb/XcodeGen)：
+需要 macOS 和 Xcode 16 或更新版本。工程文件已提交，直接打开即可：
 
 ```bash
-brew install xcodegen
-xcodegen generate
 open VRChatFriendTracker.xcodeproj
 ```
 
-也可以用命令行：
+如果增删了 Swift 文件，可用仓库内的生成脚本重建工程（不依赖 XcodeGen）：
 
 ```bash
-xcodegen generate
+node scripts/generate_xcodeproj.mjs
+```
 
+也可以用命令行构建：
+
+```bash
 xcodebuild \
   -project VRChatFriendTracker.xcodeproj \
   -scheme VRChatFriendTracker \
@@ -116,7 +118,8 @@ xcodebuild \
 
 ```text
 vrc-AD-LT-ios/
-├─ project.yml                    # XcodeGen 工程定义
+├─ VRChatFriendTracker.xcodeproj  # 已生成的标准 Xcode 工程
+├─ project.yml                    # 可选 XcodeGen 定义（参考）
 ├─ .github/workflows/
 │  ├─ ios.yml                     # 测试 + 未签名 IPA + Release
 │  └─ ios-signed.yml              # 可选签名 IPA
@@ -128,7 +131,7 @@ vrc-AD-LT-ios/
 │  ├─ Views/                      # 登录、好友、详情、历史、收藏、模型、拍立得、我的、设置
 │  └─ Resources/                  # Info.plist、Assets、AppIcon
 ├─ VRChatFriendTrackerTests/      # 核心逻辑单元测试
-└─ scripts/make_icon.ps1          # 生成 1024 像素 App Icon
+└─ scripts/                       # 生成 Xcode 工程与 1024 像素 App Icon
 ```
 
 ## 数据与缓存

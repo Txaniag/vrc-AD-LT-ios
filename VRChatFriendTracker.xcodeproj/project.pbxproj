@@ -1,0 +1,571 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7761704A3BEFDA2EAFE052D9 /* App/AppModel+Lifecycle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069DDD26921B6CFD005944D6 /* AppModel+Lifecycle.swift */; };
+		8B6690778B54A3467A170FB8 /* App/AppModel+Media.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDF561CAC229C74CF9939121 /* AppModel+Media.swift */; };
+		68712EE4F3DF0782B77FF6A5 /* App/AppModel+Sync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B52FCBEA8FA4FBF81075A8 /* AppModel+Sync.swift */; };
+		6BC0DE70987A44039C8CF0CA /* App/AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82B896C868DE30C95C62A0DA /* AppModel.swift */; };
+		DDBCB2B690C81A6FE169FF40 /* App/VRChatFriendTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F10CEA2E75A8D1C0F149565 /* VRChatFriendTrackerApp.swift */; };
+		3BD4F291ABD93258FD467EA0 /* Models/APIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 595097668D8BCC5AE6D568D8 /* APIModels.swift */; };
+		86F713FED8A24B44E867D572 /* Models/AppModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 190CF8E26311F8E899BBCD4C /* AppModels.swift */; };
+		E1D9C105DBA2D90B9E051A86 /* Services/APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC820ABFDA946AC67DDBE3B5 /* APIClient.swift */; };
+		BE99ACDF40641C40E7E41131 /* Services/AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E7B2616A68869F6B0D4F775 /* AppInfo.swift */; };
+		3542C4632431684128F0FF70 /* Services/AppStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EF947CA7193ACCDFA6BFB5E /* AppStorage.swift */; };
+		770B1B9E413BA1C97AE5EBD0 /* Services/BackgroundRefreshManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBC28D6506DEDDEC749417A7 /* BackgroundRefreshManager.swift */; };
+		890A5B1E2B4CB4CB6F4BFECB /* Services/KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AC9EC3ABD0E1C0DC96B4B41 /* KeychainStore.swift */; };
+		2653ACB6FFE06FD61443B1A3 /* Services/NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1823598C8A91EBF7F2C2B1A5 /* NotificationService.swift */; };
+		2404263D3B8C22765B4386F9 /* Services/SyncEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 483FE8AE9A8C9A0542FB1748 /* SyncEngine.swift */; };
+		A4544E2D5846F0EF9AC91F37 /* Services/TokenStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09C1AED16C65F7A79970D4D0 /* TokenStore.swift */; };
+		A9B44B37D7B5680CBF627508 /* Services/UpdateChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78C72C7837E6B437F0505188 /* UpdateChecker.swift */; };
+		47DBD42B90798ABB4DDEBDE1 /* Utilities/AsyncLock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E1534EA7FEF6D2F35B90A30 /* AsyncLock.swift */; };
+		9730CC3C07F94C9EA794EA9D /* Utilities/FriendListSorter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D1E25C0669CF11F9E635BEA /* FriendListSorter.swift */; };
+		338E88934F711363D10F325C /* Utilities/HistoryFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 146A945EA67BCD8160EE5873 /* HistoryFormatter.swift */; };
+		019BCB51114FF5D744B081F3 /* Utilities/InstanceUtil.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83D2ECA59FBCC8A769E09097 /* InstanceUtil.swift */; };
+		F808169F71161F967D613F62 /* Utilities/TimeUtil.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCD4ABE3B94B84C2AE7A8DDA /* TimeUtil.swift */; };
+		BAAE0E04C64C6E89BA104858 /* Utilities/TrustRank+Presentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BC613C20CF085BA9290B182 /* TrustRank+Presentation.swift */; };
+		3F35D6B77CC744C95281BCFC /* Views/Avatars/AvatarsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEFEA83203A2E9920DE924E6 /* AvatarsView.swift */; };
+		9D4D00DA10C00E79FD4DB66B /* Views/Components/ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 361F236FBF3D551ECBA9A839 /* ActivityView.swift */; };
+		893CED4C6C6787FC5AC6E460 /* Views/Components/AuthenticatedImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF914CBE9EA4C88D1325D0AB /* AuthenticatedImage.swift */; };
+		B41C5742B3A1A2473DCB7DE7 /* Views/Components/AvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C902BC3048B3F1CDBE521434 /* AvatarView.swift */; };
+		7E08F6972977FAB0AE8A9C29 /* Views/Components/CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B93C9D7C3A3808744D6181DB /* CardView.swift */; };
+		7BEDC906FBBD9F7A4A60D569 /* Views/Components/LinkTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAC54948804D0932262B314A /* LinkTextView.swift */; };
+		94AB6C1C61F5170EEB9BA533 /* Views/Components/RankBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D794F7EE44875CCA34F85A90 /* RankBadge.swift */; };
+		AAC6C5905C7F19CA4C01E49C /* Views/Components/WorldDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7594BBB74432F974F9B2B557 /* WorldDetailView.swift */; };
+		E635A9BCE7ADF386F03569F4 /* Views/Detail/FriendDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 485B6A6272EAE4FD3981219E /* FriendDetailView.swift */; };
+		A35C4783D144BCC621C1365B /* Views/Favorites/FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A7213EB7D4C7606AC69DBB /* FavoritesView.swift */; };
+		48B3F9E0F7F7DBB16E24693F /* Views/Friends/FriendRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DEB7FDF54428DC4017948F3 /* FriendRow.swift */; };
+		E68BC25F89445E4A82CDEAC9 /* Views/Friends/FriendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8921EC61208519274AA1ABC4 /* FriendsView.swift */; };
+		0746EAC9E845F75E16405D7C /* Views/History/HistoryEventRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5EC8AF2CDDD7EC567594668 /* HistoryEventRow.swift */; };
+		7C2831C0883A5EFD5CDDE229 /* Views/History/HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA62438DD7BCAECE552460C3 /* HistoryView.swift */; };
+		0FD79ADA2DAD1C204945298E /* Views/Login/LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FF26D7D0D5F6A18D695DB28 /* LoginView.swift */; };
+		39C6838B654B1316EFC0F94E /* Views/Own/OwnProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 547136ED1395A3FC478E19E0 /* OwnProfileView.swift */; };
+		4802F4E8ED0E86AE85894388 /* Views/Prints/PrintsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2A785B1C5FB59D06991DE51 /* PrintsView.swift */; };
+		5CDE8C56F58D11B5549A9BBD /* Views/Root/MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD40C9478464E6AD3245E800 /* MainTabView.swift */; };
+		D8F6B73699C04814CCA59005 /* Views/Root/RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B777F57A37B4252780892CB6 /* RootView.swift */; };
+		A36A32BDD62C769064E70E30 /* Views/Settings/DiagnosticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DB3C2E54E4CA20031C53CCD /* DiagnosticsView.swift */; };
+		0AB8652B6C5DE8275C2E49F8 /* Views/Settings/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8D9B656726DE91812189F7C /* SettingsView.swift */; };
+		2FFCBF0F95F6A1E38C0F4FF8 /* CoreLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50019D14CAA0BCFEE2F395AF /* CoreLogicTests.swift */; };
+		DF417C10F3B796AB7AF7AA45 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 95658A7AC023A9758E27E3B5 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		34FD9F0AAB104332F3EE3348 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E3435DDA2687639586BF0B70;
+			remoteInfo = VRChatFriendTracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		84337AD8D27FCD69AF2C4FC2 /* VRChatFriendTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VRChatFriendTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DFDED23FA58339F9273F6C84 /* VRChatFriendTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VRChatFriendTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		069DDD26921B6CFD005944D6 /* AppModel+Lifecycle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/AppModel+Lifecycle.swift"; sourceTree = "<group>"; };
+		FDF561CAC229C74CF9939121 /* AppModel+Media.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/AppModel+Media.swift"; sourceTree = "<group>"; };
+		59B52FCBEA8FA4FBF81075A8 /* AppModel+Sync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/AppModel+Sync.swift"; sourceTree = "<group>"; };
+		82B896C868DE30C95C62A0DA /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/AppModel.swift"; sourceTree = "<group>"; };
+		1F10CEA2E75A8D1C0F149565 /* VRChatFriendTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/VRChatFriendTrackerApp.swift"; sourceTree = "<group>"; };
+		595097668D8BCC5AE6D568D8 /* APIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/APIModels.swift"; sourceTree = "<group>"; };
+		190CF8E26311F8E899BBCD4C /* AppModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/AppModels.swift"; sourceTree = "<group>"; };
+		AC820ABFDA946AC67DDBE3B5 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/APIClient.swift"; sourceTree = "<group>"; };
+		2E7B2616A68869F6B0D4F775 /* AppInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/AppInfo.swift"; sourceTree = "<group>"; };
+		2EF947CA7193ACCDFA6BFB5E /* AppStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/AppStorage.swift"; sourceTree = "<group>"; };
+		FBC28D6506DEDDEC749417A7 /* BackgroundRefreshManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/BackgroundRefreshManager.swift"; sourceTree = "<group>"; };
+		7AC9EC3ABD0E1C0DC96B4B41 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/KeychainStore.swift"; sourceTree = "<group>"; };
+		1823598C8A91EBF7F2C2B1A5 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/NotificationService.swift"; sourceTree = "<group>"; };
+		483FE8AE9A8C9A0542FB1748 /* SyncEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/SyncEngine.swift"; sourceTree = "<group>"; };
+		09C1AED16C65F7A79970D4D0 /* TokenStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/TokenStore.swift"; sourceTree = "<group>"; };
+		78C72C7837E6B437F0505188 /* UpdateChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/UpdateChecker.swift"; sourceTree = "<group>"; };
+		0E1534EA7FEF6D2F35B90A30 /* AsyncLock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Utilities/AsyncLock.swift"; sourceTree = "<group>"; };
+		0D1E25C0669CF11F9E635BEA /* FriendListSorter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Utilities/FriendListSorter.swift"; sourceTree = "<group>"; };
+		146A945EA67BCD8160EE5873 /* HistoryFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Utilities/HistoryFormatter.swift"; sourceTree = "<group>"; };
+		83D2ECA59FBCC8A769E09097 /* InstanceUtil.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Utilities/InstanceUtil.swift"; sourceTree = "<group>"; };
+		DCD4ABE3B94B84C2AE7A8DDA /* TimeUtil.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Utilities/TimeUtil.swift"; sourceTree = "<group>"; };
+		7BC613C20CF085BA9290B182 /* TrustRank+Presentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Utilities/TrustRank+Presentation.swift"; sourceTree = "<group>"; };
+		EEFEA83203A2E9920DE924E6 /* AvatarsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Avatars/AvatarsView.swift"; sourceTree = "<group>"; };
+		361F236FBF3D551ECBA9A839 /* ActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Components/ActivityView.swift"; sourceTree = "<group>"; };
+		FF914CBE9EA4C88D1325D0AB /* AuthenticatedImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Components/AuthenticatedImage.swift"; sourceTree = "<group>"; };
+		C902BC3048B3F1CDBE521434 /* AvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Components/AvatarView.swift"; sourceTree = "<group>"; };
+		B93C9D7C3A3808744D6181DB /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Components/CardView.swift"; sourceTree = "<group>"; };
+		EAC54948804D0932262B314A /* LinkTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Components/LinkTextView.swift"; sourceTree = "<group>"; };
+		D794F7EE44875CCA34F85A90 /* RankBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Components/RankBadge.swift"; sourceTree = "<group>"; };
+		7594BBB74432F974F9B2B557 /* WorldDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Components/WorldDetailView.swift"; sourceTree = "<group>"; };
+		485B6A6272EAE4FD3981219E /* FriendDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Detail/FriendDetailView.swift"; sourceTree = "<group>"; };
+		A1A7213EB7D4C7606AC69DBB /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Favorites/FavoritesView.swift"; sourceTree = "<group>"; };
+		7DEB7FDF54428DC4017948F3 /* FriendRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Friends/FriendRow.swift"; sourceTree = "<group>"; };
+		8921EC61208519274AA1ABC4 /* FriendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Friends/FriendsView.swift"; sourceTree = "<group>"; };
+		A5EC8AF2CDDD7EC567594668 /* HistoryEventRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/History/HistoryEventRow.swift"; sourceTree = "<group>"; };
+		DA62438DD7BCAECE552460C3 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/History/HistoryView.swift"; sourceTree = "<group>"; };
+		9FF26D7D0D5F6A18D695DB28 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Login/LoginView.swift"; sourceTree = "<group>"; };
+		547136ED1395A3FC478E19E0 /* OwnProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Own/OwnProfileView.swift"; sourceTree = "<group>"; };
+		E2A785B1C5FB59D06991DE51 /* PrintsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Prints/PrintsView.swift"; sourceTree = "<group>"; };
+		AD40C9478464E6AD3245E800 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Root/MainTabView.swift"; sourceTree = "<group>"; };
+		B777F57A37B4252780892CB6 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Root/RootView.swift"; sourceTree = "<group>"; };
+		8DB3C2E54E4CA20031C53CCD /* DiagnosticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Settings/DiagnosticsView.swift"; sourceTree = "<group>"; };
+		D8D9B656726DE91812189F7C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Settings/SettingsView.swift"; sourceTree = "<group>"; };
+		50019D14CAA0BCFEE2F395AF /* CoreLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CoreLogicTests.swift"; sourceTree = "<group>"; };
+		95658A7AC023A9758E27E3B5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8BAC9C968505E65160A346F4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6EFAB1ECC0D092E20FE51FCD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		35F1006C97E0D485FB4F1132 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		518DA81DB9B99529C0C0AEBE = {
+			isa = PBXGroup;
+			children = (
+				82CF2A43A7100F086D7FCFDD /* VRChatFriendTracker */,
+				A0937472EE5878FA82CB0F7E /* VRChatFriendTrackerTests */,
+				547D009064F7C3F13BEF3460 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		82CF2A43A7100F086D7FCFDD /* VRChatFriendTracker */ = {
+			isa = PBXGroup;
+			children = (
+				069DDD26921B6CFD005944D6 /* AppModel+Lifecycle.swift */,
+				FDF561CAC229C74CF9939121 /* AppModel+Media.swift */,
+				59B52FCBEA8FA4FBF81075A8 /* AppModel+Sync.swift */,
+				82B896C868DE30C95C62A0DA /* AppModel.swift */,
+				1F10CEA2E75A8D1C0F149565 /* VRChatFriendTrackerApp.swift */,
+				595097668D8BCC5AE6D568D8 /* APIModels.swift */,
+				190CF8E26311F8E899BBCD4C /* AppModels.swift */,
+				AC820ABFDA946AC67DDBE3B5 /* APIClient.swift */,
+				2E7B2616A68869F6B0D4F775 /* AppInfo.swift */,
+				2EF947CA7193ACCDFA6BFB5E /* AppStorage.swift */,
+				FBC28D6506DEDDEC749417A7 /* BackgroundRefreshManager.swift */,
+				7AC9EC3ABD0E1C0DC96B4B41 /* KeychainStore.swift */,
+				1823598C8A91EBF7F2C2B1A5 /* NotificationService.swift */,
+				483FE8AE9A8C9A0542FB1748 /* SyncEngine.swift */,
+				09C1AED16C65F7A79970D4D0 /* TokenStore.swift */,
+				78C72C7837E6B437F0505188 /* UpdateChecker.swift */,
+				0E1534EA7FEF6D2F35B90A30 /* AsyncLock.swift */,
+				0D1E25C0669CF11F9E635BEA /* FriendListSorter.swift */,
+				146A945EA67BCD8160EE5873 /* HistoryFormatter.swift */,
+				83D2ECA59FBCC8A769E09097 /* InstanceUtil.swift */,
+				DCD4ABE3B94B84C2AE7A8DDA /* TimeUtil.swift */,
+				7BC613C20CF085BA9290B182 /* TrustRank+Presentation.swift */,
+				EEFEA83203A2E9920DE924E6 /* AvatarsView.swift */,
+				361F236FBF3D551ECBA9A839 /* ActivityView.swift */,
+				FF914CBE9EA4C88D1325D0AB /* AuthenticatedImage.swift */,
+				C902BC3048B3F1CDBE521434 /* AvatarView.swift */,
+				B93C9D7C3A3808744D6181DB /* CardView.swift */,
+				EAC54948804D0932262B314A /* LinkTextView.swift */,
+				D794F7EE44875CCA34F85A90 /* RankBadge.swift */,
+				7594BBB74432F974F9B2B557 /* WorldDetailView.swift */,
+				485B6A6272EAE4FD3981219E /* FriendDetailView.swift */,
+				A1A7213EB7D4C7606AC69DBB /* FavoritesView.swift */,
+				7DEB7FDF54428DC4017948F3 /* FriendRow.swift */,
+				8921EC61208519274AA1ABC4 /* FriendsView.swift */,
+				A5EC8AF2CDDD7EC567594668 /* HistoryEventRow.swift */,
+				DA62438DD7BCAECE552460C3 /* HistoryView.swift */,
+				9FF26D7D0D5F6A18D695DB28 /* LoginView.swift */,
+				547136ED1395A3FC478E19E0 /* OwnProfileView.swift */,
+				E2A785B1C5FB59D06991DE51 /* PrintsView.swift */,
+				AD40C9478464E6AD3245E800 /* MainTabView.swift */,
+				B777F57A37B4252780892CB6 /* RootView.swift */,
+				8DB3C2E54E4CA20031C53CCD /* DiagnosticsView.swift */,
+				D8D9B656726DE91812189F7C /* SettingsView.swift */,
+				AAE953452CCD6DDD91445CEA /* Resources */,
+			);
+			path = VRChatFriendTracker;
+			sourceTree = "<group>";
+		};
+		AAE953452CCD6DDD91445CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				95658A7AC023A9758E27E3B5 /* Assets.xcassets */,
+				8BAC9C968505E65160A346F4 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A0937472EE5878FA82CB0F7E /* VRChatFriendTrackerTests */ = {
+			isa = PBXGroup;
+			children = (
+				50019D14CAA0BCFEE2F395AF /* CoreLogicTests.swift */,
+			);
+			path = VRChatFriendTrackerTests;
+			sourceTree = "<group>";
+		};
+		547D009064F7C3F13BEF3460 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				84337AD8D27FCD69AF2C4FC2 /* VRChatFriendTracker.app */,
+				DFDED23FA58339F9273F6C84 /* VRChatFriendTrackerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E3435DDA2687639586BF0B70 /* VRChatFriendTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D97B77EAD2380603A3F2A82 /* Build configuration list for PBXNativeTarget "VRChatFriendTracker" */;
+			buildPhases = (
+				4821909E9BF9E73E471FEA84 /* Sources */,
+				6EFAB1ECC0D092E20FE51FCD /* Frameworks */,
+				F667297ED3AB90EAC07798D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VRChatFriendTracker;
+			productName = VRChatFriendTracker;
+			productReference = 84337AD8D27FCD69AF2C4FC2 /* VRChatFriendTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A700229C3AC2DAE057FE5B27 /* VRChatFriendTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0F471B4923D46E58DCE40A0E /* Build configuration list for PBXNativeTarget "VRChatFriendTrackerTests" */;
+			buildPhases = (
+				D3B6D4B6799995BE6A7BCB75 /* Sources */,
+				35F1006C97E0D485FB4F1132 /* Frameworks */,
+				6D500EBBE8103AB1D9AC843C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AE6F897E25D6817EBA23A3C8 /* PBXTargetDependency */,
+			);
+			name = VRChatFriendTrackerTests;
+			productName = VRChatFriendTrackerTests;
+			productReference = DFDED23FA58339F9273F6C84 /* VRChatFriendTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					E3435DDA2687639586BF0B70 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A700229C3AC2DAE057FE5B27 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = E3435DDA2687639586BF0B70;
+					};
+				};
+			};
+			buildConfigurationList = 1F4E3D13C2320EDA50221924 /* Build configuration list for PBXProject "VRChatFriendTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 547D009064F7C3F13BEF3460 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E3435DDA2687639586BF0B70 /* VRChatFriendTracker */,
+				A700229C3AC2DAE057FE5B27 /* VRChatFriendTrackerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F667297ED3AB90EAC07798D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF417C10F3B796AB7AF7AA45 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D500EBBE8103AB1D9AC843C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4821909E9BF9E73E471FEA84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7761704A3BEFDA2EAFE052D9 /* App/AppModel+Lifecycle.swift in Sources */,
+				8B6690778B54A3467A170FB8 /* App/AppModel+Media.swift in Sources */,
+				68712EE4F3DF0782B77FF6A5 /* App/AppModel+Sync.swift in Sources */,
+				6BC0DE70987A44039C8CF0CA /* App/AppModel.swift in Sources */,
+				DDBCB2B690C81A6FE169FF40 /* App/VRChatFriendTrackerApp.swift in Sources */,
+				3BD4F291ABD93258FD467EA0 /* Models/APIModels.swift in Sources */,
+				86F713FED8A24B44E867D572 /* Models/AppModels.swift in Sources */,
+				E1D9C105DBA2D90B9E051A86 /* Services/APIClient.swift in Sources */,
+				BE99ACDF40641C40E7E41131 /* Services/AppInfo.swift in Sources */,
+				3542C4632431684128F0FF70 /* Services/AppStorage.swift in Sources */,
+				770B1B9E413BA1C97AE5EBD0 /* Services/BackgroundRefreshManager.swift in Sources */,
+				890A5B1E2B4CB4CB6F4BFECB /* Services/KeychainStore.swift in Sources */,
+				2653ACB6FFE06FD61443B1A3 /* Services/NotificationService.swift in Sources */,
+				2404263D3B8C22765B4386F9 /* Services/SyncEngine.swift in Sources */,
+				A4544E2D5846F0EF9AC91F37 /* Services/TokenStore.swift in Sources */,
+				A9B44B37D7B5680CBF627508 /* Services/UpdateChecker.swift in Sources */,
+				47DBD42B90798ABB4DDEBDE1 /* Utilities/AsyncLock.swift in Sources */,
+				9730CC3C07F94C9EA794EA9D /* Utilities/FriendListSorter.swift in Sources */,
+				338E88934F711363D10F325C /* Utilities/HistoryFormatter.swift in Sources */,
+				019BCB51114FF5D744B081F3 /* Utilities/InstanceUtil.swift in Sources */,
+				F808169F71161F967D613F62 /* Utilities/TimeUtil.swift in Sources */,
+				BAAE0E04C64C6E89BA104858 /* Utilities/TrustRank+Presentation.swift in Sources */,
+				3F35D6B77CC744C95281BCFC /* Views/Avatars/AvatarsView.swift in Sources */,
+				9D4D00DA10C00E79FD4DB66B /* Views/Components/ActivityView.swift in Sources */,
+				893CED4C6C6787FC5AC6E460 /* Views/Components/AuthenticatedImage.swift in Sources */,
+				B41C5742B3A1A2473DCB7DE7 /* Views/Components/AvatarView.swift in Sources */,
+				7E08F6972977FAB0AE8A9C29 /* Views/Components/CardView.swift in Sources */,
+				7BEDC906FBBD9F7A4A60D569 /* Views/Components/LinkTextView.swift in Sources */,
+				94AB6C1C61F5170EEB9BA533 /* Views/Components/RankBadge.swift in Sources */,
+				AAC6C5905C7F19CA4C01E49C /* Views/Components/WorldDetailView.swift in Sources */,
+				E635A9BCE7ADF386F03569F4 /* Views/Detail/FriendDetailView.swift in Sources */,
+				A35C4783D144BCC621C1365B /* Views/Favorites/FavoritesView.swift in Sources */,
+				48B3F9E0F7F7DBB16E24693F /* Views/Friends/FriendRow.swift in Sources */,
+				E68BC25F89445E4A82CDEAC9 /* Views/Friends/FriendsView.swift in Sources */,
+				0746EAC9E845F75E16405D7C /* Views/History/HistoryEventRow.swift in Sources */,
+				7C2831C0883A5EFD5CDDE229 /* Views/History/HistoryView.swift in Sources */,
+				0FD79ADA2DAD1C204945298E /* Views/Login/LoginView.swift in Sources */,
+				39C6838B654B1316EFC0F94E /* Views/Own/OwnProfileView.swift in Sources */,
+				4802F4E8ED0E86AE85894388 /* Views/Prints/PrintsView.swift in Sources */,
+				5CDE8C56F58D11B5549A9BBD /* Views/Root/MainTabView.swift in Sources */,
+				D8F6B73699C04814CCA59005 /* Views/Root/RootView.swift in Sources */,
+				A36A32BDD62C769064E70E30 /* Views/Settings/DiagnosticsView.swift in Sources */,
+				0AB8652B6C5DE8275C2E49F8 /* Views/Settings/SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3B6D4B6799995BE6A7BCB75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2FFCBF0F95F6A1E38C0F4FF8 /* CoreLogicTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AE6F897E25D6817EBA23A3C8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E3435DDA2687639586BF0B70 /* VRChatFriendTracker */;
+			targetProxy = 34FD9F0AAB104332F3EE3348 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4A43692AD8BCEEB8B727C85B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = "NO";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				COPY_PHASE_STRIP = "NO";
+				CURRENT_PROJECT_VERSION = "122";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				ENABLE_TESTABILITY = "YES";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				GCC_OPTIMIZATION_LEVEL = "0";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				MARKETING_VERSION = "1.8.7";
+				ONLY_ACTIVE_ARCH = "YES";
+				SDKROOT = "iphoneos";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = "minimal";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C28449456A5A705A7479770B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = "NO";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				COPY_PHASE_STRIP = "NO";
+				CURRENT_PROJECT_VERSION = "122";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = "NO";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				MARKETING_VERSION = "1.8.7";
+				SDKROOT = "iphoneos";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = "minimal";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = "YES";
+			};
+			name = Release;
+		};
+		0615050D04BD2DC4E6CFFAFF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "AccentColor";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "122";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_TESTABILITY = "YES";
+				GENERATE_INFOPLIST_FILE = "NO";
+				INFOPLIST_FILE = "VRChatFriendTracker/Resources/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "1.8.7";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vrc.friendtracker.ios";
+				PRODUCT_NAME = "VRChatFriendTracker";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = "minimal";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2761849A6D0E26CA4E1817A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "AccentColor";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "122";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = "NO";
+				INFOPLIST_FILE = "VRChatFriendTracker/Resources/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "1.8.7";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vrc.friendtracker.ios";
+				PRODUCT_NAME = "VRChatFriendTracker";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = "NO";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = "minimal";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FC45C70AF9BBBC9692F6FCD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "122";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = "YES";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				MARKETING_VERSION = "1.8.7";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vrc.friendtracker.ios.tests";
+				PRODUCT_NAME = "VRChatFriendTrackerTests";
+				SWIFT_EMIT_LOC_STRINGS = "NO";
+				SWIFT_STRICT_CONCURRENCY = "minimal";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VRChatFriendTracker.app/VRChatFriendTracker";
+			};
+			name = Debug;
+		};
+		3B9DBBBF25E35C4FAE79C30C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "122";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = "YES";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				MARKETING_VERSION = "1.8.7";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.vrc.friendtracker.ios.tests";
+				PRODUCT_NAME = "VRChatFriendTrackerTests";
+				SWIFT_EMIT_LOC_STRINGS = "NO";
+				SWIFT_STRICT_CONCURRENCY = "minimal";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VRChatFriendTracker.app/VRChatFriendTracker";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1F4E3D13C2320EDA50221924 /* Build configuration list for PBXProject "VRChatFriendTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A43692AD8BCEEB8B727C85B /* Debug */,
+				C28449456A5A705A7479770B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1D97B77EAD2380603A3F2A82 /* Build configuration list for PBXNativeTarget "VRChatFriendTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0615050D04BD2DC4E6CFFAFF /* Debug */,
+				2761849A6D0E26CA4E1817A1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0F471B4923D46E58DCE40A0E /* Build configuration list for PBXNativeTarget "VRChatFriendTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC45C70AF9BBBC9692F6FCD0 /* Debug */,
+				3B9DBBBF25E35C4FAE79C30C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
