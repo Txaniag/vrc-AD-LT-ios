@@ -178,4 +178,16 @@ final class CoreLogicTests: XCTestCase {
         XCTAssertFalse(settings.backgroundRefreshEnabled)
         XCTAssertTrue(settings.autoLoginEnabled)
     }
+
+    func testAppTabOrderTitlesAndHitMapping() {
+        XCTAssertEqual(AppTab.allCases.map(\.title), ["好友", "收藏", "模型", "拍立得", "我的"])
+        XCTAssertEqual(AppTab.tab(atLocationX: -10, barWidth: 350), .friends)
+        XCTAssertEqual(AppTab.tab(atLocationX: 35, barWidth: 350), .friends)
+        XCTAssertEqual(AppTab.tab(atLocationX: 105, barWidth: 350), .favorites)
+        XCTAssertEqual(AppTab.tab(atLocationX: 175, barWidth: 350), .avatars)
+        XCTAssertEqual(AppTab.tab(atLocationX: 245, barWidth: 350), .prints)
+        XCTAssertEqual(AppTab.tab(atLocationX: 340, barWidth: 350), .profile)
+        XCTAssertEqual(AppTab.tab(atLocationX: 400, barWidth: 350), .profile)
+        XCTAssertEqual(AppTab.tab(atLocationX: 50, barWidth: 0), .friends)
+    }
 }

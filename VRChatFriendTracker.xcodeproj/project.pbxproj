@@ -46,8 +46,11 @@
 		0FD79ADA2DAD1C204945298E /* Views/Login/LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FF26D7D0D5F6A18D695DB28 /* LoginView.swift */; };
 		39C6838B654B1316EFC0F94E /* Views/Own/OwnProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 547136ED1395A3FC478E19E0 /* OwnProfileView.swift */; };
 		4802F4E8ED0E86AE85894388 /* Views/Prints/PrintsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2A785B1C5FB59D06991DE51 /* PrintsView.swift */; };
+		9CFC1B7E083140862503555B /* Views/Root/AppTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFFB71F91044C0C75282ECB8 /* AppTab.swift */; };
+		284465185C59DD1EC234B722 /* Views/Root/FloatingTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 176676459A3D8D9FDB37EA94 /* FloatingTabBar.swift */; };
 		5CDE8C56F58D11B5549A9BBD /* Views/Root/MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD40C9478464E6AD3245E800 /* MainTabView.swift */; };
 		D8F6B73699C04814CCA59005 /* Views/Root/RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B777F57A37B4252780892CB6 /* RootView.swift */; };
+		30323EF1ADD6C6DBEB782582 /* Views/Root/TabBarIconViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D497791FECFBF326AF71003 /* TabBarIconViews.swift */; };
 		A36A32BDD62C769064E70E30 /* Views/Settings/DiagnosticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DB3C2E54E4CA20031C53CCD /* DiagnosticsView.swift */; };
 		0AB8652B6C5DE8275C2E49F8 /* Views/Settings/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8D9B656726DE91812189F7C /* SettingsView.swift */; };
 		2FFCBF0F95F6A1E38C0F4FF8 /* CoreLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50019D14CAA0BCFEE2F395AF /* CoreLogicTests.swift */; };
@@ -106,8 +109,11 @@
 		9FF26D7D0D5F6A18D695DB28 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Login/LoginView.swift"; sourceTree = "<group>"; };
 		547136ED1395A3FC478E19E0 /* OwnProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Own/OwnProfileView.swift"; sourceTree = "<group>"; };
 		E2A785B1C5FB59D06991DE51 /* PrintsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Prints/PrintsView.swift"; sourceTree = "<group>"; };
+		EFFB71F91044C0C75282ECB8 /* AppTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Root/AppTab.swift"; sourceTree = "<group>"; };
+		176676459A3D8D9FDB37EA94 /* FloatingTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Root/FloatingTabBar.swift"; sourceTree = "<group>"; };
 		AD40C9478464E6AD3245E800 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Root/MainTabView.swift"; sourceTree = "<group>"; };
 		B777F57A37B4252780892CB6 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Root/RootView.swift"; sourceTree = "<group>"; };
+		0D497791FECFBF326AF71003 /* TabBarIconViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Root/TabBarIconViews.swift"; sourceTree = "<group>"; };
 		8DB3C2E54E4CA20031C53CCD /* DiagnosticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Settings/DiagnosticsView.swift"; sourceTree = "<group>"; };
 		D8D9B656726DE91812189F7C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Settings/SettingsView.swift"; sourceTree = "<group>"; };
 		50019D14CAA0BCFEE2F395AF /* CoreLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CoreLogicTests.swift"; sourceTree = "<group>"; };
@@ -184,8 +190,11 @@
 				9FF26D7D0D5F6A18D695DB28 /* LoginView.swift */,
 				547136ED1395A3FC478E19E0 /* OwnProfileView.swift */,
 				E2A785B1C5FB59D06991DE51 /* PrintsView.swift */,
+				EFFB71F91044C0C75282ECB8 /* AppTab.swift */,
+				176676459A3D8D9FDB37EA94 /* FloatingTabBar.swift */,
 				AD40C9478464E6AD3245E800 /* MainTabView.swift */,
 				B777F57A37B4252780892CB6 /* RootView.swift */,
+				0D497791FECFBF326AF71003 /* TabBarIconViews.swift */,
 				8DB3C2E54E4CA20031C53CCD /* DiagnosticsView.swift */,
 				D8D9B656726DE91812189F7C /* SettingsView.swift */,
 				AAE953452CCD6DDD91445CEA /* Resources */,
@@ -357,8 +366,11 @@
 				0FD79ADA2DAD1C204945298E /* Views/Login/LoginView.swift in Sources */,
 				39C6838B654B1316EFC0F94E /* Views/Own/OwnProfileView.swift in Sources */,
 				4802F4E8ED0E86AE85894388 /* Views/Prints/PrintsView.swift in Sources */,
+				9CFC1B7E083140862503555B /* Views/Root/AppTab.swift in Sources */,
+				284465185C59DD1EC234B722 /* Views/Root/FloatingTabBar.swift in Sources */,
 				5CDE8C56F58D11B5549A9BBD /* Views/Root/MainTabView.swift in Sources */,
 				D8F6B73699C04814CCA59005 /* Views/Root/RootView.swift in Sources */,
+				30323EF1ADD6C6DBEB782582 /* Views/Root/TabBarIconViews.swift in Sources */,
 				A36A32BDD62C769064E70E30 /* Views/Settings/DiagnosticsView.swift in Sources */,
 				0AB8652B6C5DE8275C2E49F8 /* Views/Settings/SettingsView.swift in Sources */,
 			);
